@@ -1,0 +1,117 @@
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #07090e;
+  --foreground: #f6f3eb;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle dot-grid pattern for intelligence workspace */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(44, 56, 80, 0.4) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-dot-pattern-dense {
+  background-image: radial-gradient(rgba(249, 115, 22, 0.15) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Custom editorial scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #07090e;
+}
+::-webkit-scrollbar-thumb {
+  background: #20283a;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b4864;
+}
+
+/* Leaflet dark theme adjustments */
+.leaflet-container {
+  background-color: #090c13 !important;
+  font-family: inherit;
+}
+.leaflet-tile {
+  filter: brightness(0.85) invert(1) contrast(2.6) hue-rotate(200deg) saturate(0.25) brightness(0.65);
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #131824 !important;
+  color: #f6f3eb !important;
+  border: 1px solid #20283a !important;
+  border-radius: 6px !important;
+  box-shadow: 0 12px 30px -4px rgba(0, 0, 0, 0.7) !important;
+}
+.leaflet-popup-content {
+  margin: 12px 16px !important;
+  font-size: 12px !important;
+  line-height: 1.45 !important;
+}
+.leaflet-container .leaflet-control-attribution {
+  background: rgba(7, 9, 14, 0.9) !important;
+  color: #8e7e64 !important;
+  font-size: 10px !important;
+  border-top-left-radius: 4px;
+}
+.leaflet-container .leaflet-control-zoom a {
+  background: #131824 !important;
+  color: #f6f3eb !important;
+  border: 1px solid #20283a !important;
+}
+.leaflet-container .leaflet-control-zoom a:hover {
+  background: #20283a !important;
+  color: #fb923c !important;
+}
+
+/* High-contrast Print Styles for Official Dossier */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-size: 11pt !important;
+  }
+  header, footer, nav, button, .no-print {
+    display: none !important;
+  }
+  .bg-editorial-card, .bg-editorial-surface {
+    background: transparent !important;
+    border: 1px solid #dddddd !important;
+    color: #111111 !important;
+    box-shadow: none !important;
+  }
+  .text-ivory-50, .text-ivory-100, .text-ivory-200, .text-ivory-300 {
+    color: #111111 !important;
+  }
+  .text-ivory-400, .text-ivory-500 {
+    color: #444444 !important;
+  }
+  .text-signal-400, .text-signal-500 {
+    color: #c2410c !important;
+  }
+  a {
+    color: #111111 !important;
+    text-decoration: underline !important;
+  }
+  .print-break-before {
+    page-break-before: always;
+  }
+}
