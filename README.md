@@ -67,11 +67,3 @@ npm install
 npm run dev
 ```
 Frontend Dashboard: `http://localhost:3000`
-
----
-
-## 🛡️ Hackathon Verification & Integrity Rules
-1. **Zero Dummy Data:** The platform contains no mock incidents, invented rainfall numbers, or fake government files.
-2. **Attribution Guarantee:** Claims cite real documents and sensor records with token/semantic overlap validation.
-3. **Epistemic Honesty:** Official statements are classified as attributed claims, never as automatic proof of physical occurrences.
-4. **Transparent Unknowns:** Unlocated public documents are explicitly recorded as `NOT_FOUND_IN_SEARCHED_SOURCES`.
